@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 403c98b167e109144978f99a23cdd2f0, type: 3}
+  m_Name: Tower Prefabs Data
+  m_EditorClassIdentifier: 
+  towerPrefabs:
+  - {fileID: 7039195062093365396, guid: 42800ce28c99ffa41a08b565dc2b5b25, type: 3}
+  - {fileID: 6250267843465991779, guid: 834bad2a7875fae4cab11c2cc06e3da9, type: 3}
+  - {fileID: 327208264111452615, guid: 528fcc939d4c01f4d9ef227838fb25ab, type: 3}
+  - {fileID: 749817768728055825, guid: 44faa798738384e449b90f31d0cdea00, type: 3}
+  - {fileID: 477484328385283069, guid: a8bb8e5d1f93ad649922113c12000137, type: 3}
