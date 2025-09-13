@@ -92,7 +92,6 @@ public class EnemySpawner : MonoBehaviour
 
         if (total <= 0)
         {
-            // همه وزن‌ها صفر بودند -> برگردون اولین نوع
             return spawnRules[0].type;
         }
 

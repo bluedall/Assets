@@ -8,14 +8,14 @@ public class EnemyPoolConfig
     public EnemyType type;
     public GameObject prefab;
     public int poolSize = 5;
-    public bool expandIfEmpty = true; // اگر تمام آبجکت‌ها فعال بودند، آیا اجازه ساخت بیشتر هست؟
+    public bool expandIfEmpty = true;
 }
 public class EnemyObjectPooling : MonoBehaviour
 {
     [SerializeField] private EnemyPoolConfig[] enemyConfigs;
     private Dictionary<EnemyType, List<GameObject>> poolMap = new Dictionary<EnemyType, List<GameObject>>();
     private Dictionary<EnemyType, GameObject> prefabMap = new Dictionary<EnemyType, GameObject>();
-    [SerializeField] private Transform poolParent;
+     private Transform poolParent;
 
     private void Awake()
     {
@@ -46,7 +46,7 @@ public class EnemyObjectPooling : MonoBehaviour
         }
     }
 
-    // دریافت دشمن از پول بر اساس نوع — موقعیت را هم تنظیم می‌کند ولی فعال‌سازی را به caller می‌سپارد
+  
     public GameObject GetEnemy(EnemyType type, Vector3 spawnPosition)
     {
         if (!poolMap.ContainsKey(type))
@@ -66,7 +66,6 @@ public class EnemyObjectPooling : MonoBehaviour
             }
         }
 
-        // هیچ آبجکت غیرفعالی نبود -> بررسی توسعه پوول
         var cfg = System.Array.Find(enemyConfigs, c => c.type == type);
         if (cfg != null && cfg.expandIfEmpty)
         {
@@ -77,7 +76,6 @@ public class EnemyObjectPooling : MonoBehaviour
             return go;
         }
 
-        Debug.LogWarning($"No available enemies of type {type} in pool and expansion disabled.");
         return null;
     }
 

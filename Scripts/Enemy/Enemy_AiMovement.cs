@@ -17,13 +17,9 @@ public class Enemy_AiMovement : MonoBehaviour
     private void OnEnable()
     {
         destination = GameObject.FindGameObjectWithTag("EnemyDestination").transform;
-       // agent.enabled = true;
         moveToDestination();
     }
-    private void OnDisable()
-    {
-        //agent.enabled = false;
-    }
+
     void Update()
     {
         syncWalkAnimation();
